@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://picbuu.com/sitemap.xml
+Sitemap: https://freeonlineimageeditor-picbuu0.vercel.app/sitemap.xml

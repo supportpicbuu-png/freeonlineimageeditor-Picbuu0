@@ -1,23 +1,53 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://picbuu.com/</loc>
-    <lastmod>2026-07-06</lastmod>
+    <loc>https://freeonlineimageeditor-picbuu0.vercel.app/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://picbuu.com/tools</loc>
-    <lastmod>2026-07-06</lastmod>
+    <loc>https://freeonlineimageeditor-picbuu0.vercel.app/tools</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://picbuu.com/tools/social-media-image-resizer</loc>
-    <lastmod>2026-07-06</lastmod>
+    <loc>https://freeonlineimageeditor-picbuu0.vercel.app/tools/social-media-image-resizer</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://picbuu.com/about</loc>
-    <lastmod>2026-07-06</lastmod>
+    <loc>https://freeonlineimageeditor-picbuu0.vercel.app/tools/instagram-image-resizer</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://picbuu.com/contact</loc>
-    <lastmod>2026-07-06</lastmod>
+    <loc>https://freeonlineimageeditor-picbuu0.vercel.app/tools/png-to-jpg</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://freeonlineimageeditor-picbuu0.vercel.app/about</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://freeonlineimageeditor-picbuu0.vercel.app/contact</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://freeonlineimageeditor-picbuu0.vercel.app/privacy-policy</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://freeonlineimageeditor-picbuu0.vercel.app/cookie-policy</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://freeonlineimageeditor-picbuu0.vercel.app/terms</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
   </url>
 </urlset>
